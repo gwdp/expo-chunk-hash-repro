@@ -51,7 +51,7 @@ The script restores `HeavyComponent.tsx` on exit, so it's idempotent.
 Minimum stack:
 
 - `expo` + `expo-router` + `react-native-web`
-- `output: "server"` and `unstable_useServerRendering: true` in `app.json`
+- `"output": "server"` in `app.json`
 - One `React.lazy()` dynamic import
 
 Reproduced on:

@@ -8,15 +8,7 @@
       "output": "server"
     },
     "plugins": [
-      [
-        "expo-router",
-        {
-          "sitemap": false,
-          "unstable_useServerDataLoaders": true,
-          "unstable_useServerMiddleware": true,
-          "unstable_useServerRendering": true
-        }
-      ]
+      ["expo-router", { "sitemap": false }]
     ]
   }
 }
