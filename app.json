@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "chunk-hash-repro",
+    "slug": "chunk-hash-repro",
+    "platforms": ["web"],
+    "web": {
+      "bundler": "metro",
+      "output": "server"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "sitemap": false,
+          "unstable_useServerDataLoaders": true,
+          "unstable_useServerMiddleware": true,
+          "unstable_useServerRendering": true
+        }
+      ]
+    ]
+  }
+}

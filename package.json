@@ -1,0 +1,26 @@
+{
+  "name": "expo-chunk-hash-repro",
+  "version": "0.0.1",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "build": "expo export --platform web",
+    "repro": "bash scripts/symptom-b.sh"
+  },
+  "dependencies": {
+    "expo": "^55.0.0",
+    "expo-constants": "~55.0.0",
+    "expo-linking": "~55.0.0",
+    "expo-router": "~55.0.0",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "react-native": "0.83.2",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.23.0",
+    "react-native-web": "^0.21.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "typescript": "5.9.3"
+  }
+}
